@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.tiktok.com https://*.tiktok.com https://*.ttwstatic.com https://*.tiktokcdn.com https://*.tiktokcdn-us.com; frame-src https://www.tiktok.com; img-src 'self' data:; style-src 'self' https://*.ttwstatic.com; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>By Tarre – Hembakat & catering i Helsingborg</title>
-  <meta name="description" content="By Tarre bakar cookies, tårtor, bullar och fika med en twist – och tar beställningar på högtidscatering och mat. Helsingborg med leverans.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <meta name="description" content="By Tarre bakar cookies, tårtor, bullar och fika med en twist – och tar beställningar på högtidscatering och mat. Hembakat i Helsingborg.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -20,7 +22,7 @@
         <a href="#meny">Det här bakar vi</a>
         <a href="#bestall">Beställ</a>
       </nav>
-      <a class="btn btn--tiktok" href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener">
+      <a class="btn btn--tiktok" href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6Z"/></svg>
         <span>Följ oss</span>
       </a>
@@ -34,15 +36,13 @@
         <div class="hero__text">
           <p class="eyebrow">Hemlagat & hembakat · Helsingborg</p>
           <h1>Fika med en twist, bakat med kärlek.</h1>
-          <p class="lead">Cookies, tårtor, bullar och högtidscatering – bakat hemma i Helsingborg och levererat till dig.</p>
+          <p class="lead">Cookies, tårtor, bullar och högtidscatering – bakat hemma i Helsingborg.</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#bestall">Beställ nu</a>
             <a class="btn btn--ghost" href="#cookies">Se våra cookies</a>
           </div>
         </div>
-        <div class="hero__video">
-          <iframe src="https://www.tiktok.com/player/v1/7695454847490936067?description=0&music_info=0&rel=0" title="Saffransbullar med vaniljfyllning" allow="fullscreen"></iframe>
-        </div>
+        <div class="hero__video video-frame" data-tiktok="7695454847490936067" data-title="Saffransbullar med vaniljfyllning" data-emoji="🥐" data-eager></div>
       </div>
     </section>
 
@@ -55,19 +55,19 @@
 
         <div class="video-grid">
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7690252909627378966?description=0&music_info=0&rel=0" title="Sött & salt cookie" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7690252909627378966" data-title="Sött & salt cookie" data-emoji="🍪"></div>
             <figcaption><strong>Sött & salt</strong>Mörk choklad, Marabou och räfflade chips med havssalt.</figcaption>
           </figure>
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7702127795899616534?description=0&music_info=0&rel=0" title="Chocolate chip cookie" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7702127795899616534" data-title="Chocolate chip cookie" data-emoji="🍫"></div>
             <figcaption><strong>Chocolate chip</strong>Klassikern – gooey, chokladig och omöjlig att äta bara en av.</figcaption>
           </figure>
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7700994814287924502?description=0&music_info=0&rel=0" title="Piña colada cookie" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7700994814287924502" data-title="Piña colada cookie" data-emoji="🍍"></div>
             <figcaption><strong>Piña colada</strong>Karamelliserad ananas, kokos samt vit och mörk choklad.</figcaption>
           </figure>
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7693832183139601686?description=0&music_info=0&rel=0" title="Chocolate chip cookie med Center" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7693832183139601686" data-title="Chocolate chip cookie med Center" data-emoji="🩷"></div>
             <figcaption><strong>Choklad & Center</strong>Mörk choklad och Center-kola i en mjuk cookie.</figcaption>
           </figure>
         </div>
@@ -123,23 +123,23 @@
     <section class="section section--soft">
       <div class="wrap">
         <p class="eyebrow">Direkt från köket</p>
-        <h2>Mer från By Tarre</h2>
+        <h2>Mer från oss</h2>
 
         <div class="video-grid video-grid--more">
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7688409560142433558?description=0&music_info=0&rel=0" title="Morotskaka med frosting" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7688409560142433558" data-title="Morotskaka med frosting" data-emoji="🥕"></div>
             <figcaption><strong>Morotskaka</strong>Med en rejäl topp av frosting.</figcaption>
           </figure>
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7691718810180570390?description=0&music_info=0&rel=0" title="Kanelbullar med havtorn" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7691718810180570390" data-title="Kanelbullar med havtorn" data-emoji="🌀"></div>
             <figcaption><strong>Kanelbullar</strong>Brynt smör, dulce de leche och havtorn.</figcaption>
           </figure>
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7696954453395655958?description=0&music_info=0&rel=0" title="Vinterrulltårta med vaniljfrosting" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7696954453395655958" data-title="Vinterrulltårta med vaniljfrosting" data-emoji="🎄"></div>
             <figcaption><strong>Vinterrulltårta</strong>Vaniljfrosting och små granar av strössel.</figcaption>
           </figure>
           <figure class="video-card">
-            <div class="video-frame"><iframe src="https://www.tiktok.com/player/v1/7693278126301924630?description=0&music_info=0&rel=0" title="Plov" allow="fullscreen" loading="lazy"></iframe></div>
+            <div class="video-frame" data-tiktok="7693278126301924630" data-title="Plov" data-emoji="🍲"></div>
             <figcaption><strong>Plov</strong>Mat på förfrågan – smaker från hela världen.</figcaption>
           </figure>
         </div>
@@ -153,27 +153,39 @@
           <p class="eyebrow">Beställ</p>
           <h2>Så beställer du</h2>
           <ol class="steps">
-            <li><strong>Hör av dig</strong> via DM på TikTok eller mejl.</li>
+            <li><strong>Hör av dig</strong> via mejl eller DM på TikTok.</li>
             <li><strong>Berätta vad du önskar</strong> – vad, hur många, vilket datum och om det är till ett speciellt tillfälle.</li>
-            <li><strong>Vi bakar och levererar</strong> till dig i Helsingborg med omnejd.</li>
+            <li><strong>Vi stämmer av och bakar</strong> – vi bekräftar detaljerna och hur du får dina bakverk.</li>
           </ol>
-          <p class="note">Tips: beställ gärna i god tid inför högtider – julen brukar bli fullbokad!</p>
+          <p class="note">🌾 Allergier eller specialkost? Berätta när du beställer, så informerar vi om ingredienser och allergener.</p>
+          <p class="note">🎄 Beställ gärna i god tid inför högtider – julen brukar bli fullbokad!</p>
         </div>
+
         <div class="order__card">
-          <h3>Kontakta By Tarre</h3>
-          <a class="contact-row" href="mailto:bytarre@gmail.com?subject=Best%C3%A4llning">
+          <h3>Skicka en beställning</h3>
+          <p class="order__intro">Klicka på knappen så öppnas ett färdigt mejl – fyll bara i det som saknas.</p>
+
+          <a class="btn btn--primary btn--mail" id="mail-btn" href="mailto:bytarre@gmail.com">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.2 7 12 11.5 18.8 7H5.2Z"/></svg>
+            <span>Skicka ett mejl</span>
+          </a>
+
+          <div class="mail-alt">
+            <a class="btn btn--soft" id="gmail-btn" href="https://mail.google.com/mail/?view=cm&fs=1&to=bytarre@gmail.com" target="_blank" rel="noopener noreferrer">Öppna i Gmail</a>
+            <button class="btn btn--soft" id="copy-btn" type="button" data-copy="bytarre@gmail.com">Kopiera adressen</button>
+          </div>
+          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+
+          <div class="divider"><span>eller</span></div>
+
+          <a class="contact-row" href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener noreferrer">
+            <span class="contact-row__icon" aria-hidden="true">💬</span>
+            <span><small>Skicka ett DM på TikTok</small>@bytarre</span>
+          </a>
+          <a class="contact-row" href="mailto:bytarre@gmail.com">
             <span class="contact-row__icon" aria-hidden="true">💌</span>
             <span><small>Mejl</small>bytarre@gmail.com</span>
           </a>
-          <a class="contact-row" href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener">
-            <span class="contact-row__icon" aria-hidden="true">💬</span>
-            <span><small>DM på TikTok</small>@bytarre</span>
-          </a>
-          <div class="contact-row contact-row--static">
-            <span class="contact-row__icon" aria-hidden="true">🚗</span>
-            <span><small>Leverans</small>Vi levererar till dig</span>
-          </div>
-          <a class="btn btn--primary btn--block" href="mailto:bytarre@gmail.com?subject=Best%C3%A4llning">Skicka ett mejl</a>
         </div>
       </div>
     </section>
@@ -184,12 +196,8 @@
         <p class="eyebrow">Senaste från TikTok</p>
         <h2>Följ oss på TikTok</h2>
         <p class="section__lead">Nya bakverk, recept och smakprov – direkt från köket.</p>
-        <div class="profile-embed">
-          <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@bytarre" data-unique-id="bytarre" data-embed-type="creator" style="max-width: 780px; min-width: 288px;">
-            <section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@bytarre">@bytarre</a></section>
-          </blockquote>
-        </div>
-        <a class="btn btn--tiktok btn--lg" href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener">
+        <div class="profile-embed" id="profile-embed"></div>
+        <a class="btn btn--tiktok btn--lg" href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.3 7.3 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6Z"/></svg>
           <span>Följ @bytarre</span>
         </a>
@@ -198,20 +206,61 @@
   </main>
 
   <footer class="footer">
-    <div class="wrap footer__inner">
-      <div>
-        <p class="logo logo--light">By Tarre</p>
-        <p>Hemlagat & hembakat i Helsingborg</p>
-      </div>
-      <div class="footer__links">
-        <a href="mailto:bytarre@gmail.com">bytarre@gmail.com</a>
-        <a href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener">Följ oss på TikTok</a>
+    <div class="footer__cta">
+      <div class="wrap footer__cta-inner">
+        <div>
+          <p class="footer__cta-title">Sugen på något gott?</p>
+          <p>Cookies till kontoret, tårta till kalaset eller fika till högtiden – hör av dig!</p>
+        </div>
+        <div class="footer__cta-actions">
+          <a class="btn btn--primary" href="#bestall">Beställ nu</a>
+          <a class="btn btn--outline-light" href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener noreferrer">Följ oss på TikTok</a>
+        </div>
       </div>
     </div>
-    <p class="footer__copy">© <span id="year">2026</span> By Tarre</p>
+
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <p class="logo logo--light">By Tarre</p>
+        <p>Hemlagat & hembakat i Helsingborg. Fika med en twist och smaker från hela världen.</p>
+        <p class="footer__emoji" aria-hidden="true">🍪 🥐 🎂 ☕</p>
+      </div>
+      <nav class="footer__col" aria-label="Sidfot">
+        <p class="footer__heading">Utforska</p>
+        <a href="#cookies">Cookies</a>
+        <a href="#meny">Det här bakar vi</a>
+        <a href="#bestall">Så beställer du</a>
+      </nav>
+      <div class="footer__col">
+        <p class="footer__heading">Kontakt</p>
+        <a href="mailto:bytarre@gmail.com">bytarre@gmail.com</a>
+        <a href="https://www.tiktok.com/@bytarre" target="_blank" rel="noopener noreferrer">DM på TikTok</a>
+        <span>Helsingborg</span>
+      </div>
+      <div class="footer__col">
+        <p class="footer__heading">Information</p>
+        <a href="integritetspolicy.html">Integritetspolicy</a>
+        <a href="integritetspolicy.html#cookies">Om cookies</a>
+        <button type="button" class="linklike" data-open-consent>Cookieinställningar</button>
+      </div>
+    </div>
+
+    <div class="wrap footer__bottom">
+      <p>© <span data-year>2026</span> By Tarre</p>
+      <p>Bakat med kärlek i Helsingborg 🤎</p>
+    </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-  <script async src="https://www.tiktok.com/embed.js"></script>
+  <!-- Cookie-banner -->
+  <div class="consent" id="consent" role="dialog" aria-labelledby="consent-title" aria-describedby="consent-text" hidden>
+    <p class="consent__title" id="consent-title">🍪 Kakor – men bara de goda</p>
+    <p id="consent-text">Vi använder inga egna cookies. Våra videor visas via TikTok, som sätter cookies när de laddas. Vill du se videorna? Du kan ändra dig när som helst under <em>Cookieinställningar</em> längst ner. <a href="integritetspolicy.html#cookies">Läs mer</a></p>
+    <div class="consent__actions">
+      <button type="button" class="btn btn--primary" data-consent="accepted">Visa TikTok-videor</button>
+      <button type="button" class="btn btn--primary" data-consent="denied">Nej tack</button>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
 </body>
 </html>
